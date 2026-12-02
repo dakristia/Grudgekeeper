@@ -1,5 +1,10 @@
 # Grudgekeeper
 
+> [!WARNING]
+> **This fork is archived. Do not use it.** The active repo is
+> [vBaustad/Grudgekeeper](https://github.com/vBaustad/Grudgekeeper). Clone that one instead:
+> `git clone git@github.com:vBaustad/Grudgekeeper.git`
+
 World PvP score-keeping for WoW: Forever: who you killed, who killed you and how often, a guild
 leaderboard, and kill orders with a bounty on them.
 
